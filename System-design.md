@@ -123,7 +123,7 @@ Inspired by Google Map Reduce & Google file system.
 - DB
 - Proxy/Connection server, for decoding, decryption, decompression
 
-#Twitter
+# Twitter
 - Write 600 writes/sec, Read 6000 tweets/sec
 - No need to do strict consistency
 - Storage is cheap
