@@ -3,7 +3,7 @@ Leetcode top 50 Facebook favorite
 ______________________
 
 # Array
-
+- [maximum-swap](https://leetcode.com/problems/maximum-swap/)
 # Heaps
 
 # Strings
@@ -14,21 +14,24 @@ ______________________
 
 # Search
 - [kth-largest-element-in-an-array](https://leetcode.com/problems/kth-largest-element-in-an-array/), quick select or heap
+- [k-closest-points-to-origin](https://leetcode.com/problems/k-closest-points-to-origin/) heap or quick select
 
 # Recursion
 - [remove-invalid-parentheses](https://leetcode.com/problems/remove-invalid-parentheses/)
 - [expression-add-operators](https://leetcode.com/problems/expression-add-operators/) divide and conquer
+- [check-if-an-original-string-exists-given-two-encoded-strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/)
 
 # Sorting
 
 # Stacks
--[exclusive-time-of-functions](https://leetcode.com/problems/exclusive-time-of-functions/)
+- [exclusive-time-of-functions](https://leetcode.com/problems/exclusive-time-of-functions/)
 
 # Hash tables
-
+- [accounts-merge](https://leetcode.com/problems/accounts-merge/)
 # Queues
 
 # Graphs
+- [making-a-large-island](https://leetcode.com/problems/making-a-large-island/)
 
 # Linked lists
 
@@ -72,5 +75,18 @@ ______________________
 - [random-pick-with-weight](https://leetcode.com/problems/random-pick-with-weight/) random.randrange(0, self.sum)
 - [diameter-of-binary-tree](https://leetcode.com/problems/diameter-of-binary-tree/)
 - [subarray-sum-equals-k](https://leetcode.com/problems/subarray-sum-equals-k/) presum + dict
-
+- [valid-palindrome-ii](https://leetcode.com/problems/valid-palindrome-ii/)
+- [insert-into-a-sorted-circular-linked-list](https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/)
+- [toeplitz-matrix](https://leetcode.com/problems/toeplitz-matrix/)
+- [custom-sort-string](https://leetcode.com/problems/custom-sort-string/)
+- [minimum-add-to-make-parentheses-valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) stack
+- [range-sum-of-bst](https://leetcode.com/problems/range-sum-of-bst/)
+- [vertical-order-traversal-of-a-binary-tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/) dict, nested dict
+- [remove-all-adjacent-duplicates-in-string](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) stack
+- [shortest-path-in-binary-matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/) BFS
+- [minimum-remove-to-make-valid-parentheses](https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/) stack
+- [dot-product-of-two-sparse-vectors](https://leetcode.com/problems/dot-product-of-two-sparse-vectors/)
+- [lowest-common-ancestor-of-a-binary-tree-iii](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/)
+- [buildings-with-an-ocean-view](https://leetcode.com/problems/buildings-with-an-ocean-view/) monostack
+- [cutting-ribbons](https://leetcode.com/problems/cutting-ribbons/) binary search
 
