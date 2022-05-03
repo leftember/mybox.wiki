@@ -114,6 +114,10 @@ Inspired by Google Map Reduce & Google file system.
 - Cleanup service, aync, to do clean up after expiration
 
 # tinyurl.com
+- short url choice
+    - B62, 7 bits has 3,521,614,606,208. 3.5 trillion.
+
+    - MD5 hash, can use, but has too long result, lots of collision
 
 # Massive multiplayer online gaming backend
 - LB
