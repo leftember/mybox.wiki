@@ -161,4 +161,19 @@ Inspired by Google Map Reduce & Google file system.
     - XtreemFS
  - [Excalidraw](https://excalidraw.com/#json=Wo6pQ8G8g1VxkDhFa8jlA,NUtbaqEAJaYbIhEH69S8pA)
 
-# ss
+# Realtime DB (in memory database)
+in memory DB is 10 times faster than SSD disk, 80 times faster than HDD
+- No need serialization
+- WAL file for recovery or rebuild
+- But high cost
+- AVL tree inMem DB vs B+ tree or RMDBS
+- Not using hash, because of hash doesn't support range query, or min, max etc query
+
+# large scale, low latency DB
+- HBase for write intense work
+- Discuss the characters and challenges for the problem
+
+# distributed file storage
+- s
+
+
